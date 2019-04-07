@@ -1,3 +1,4 @@
+Requirements: Node installed, npm
 1. Git pull repository
 2. open 2 terminals for simplicity
 3. Terminal 1: /pkmn_auto_chess/
