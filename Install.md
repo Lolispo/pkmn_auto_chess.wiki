@@ -1,4 +1,8 @@
-Requirements: Node installed, npm
+Node installation:
+* [Windows](https://nodejs.org/en/download/)
+* [Ubuntu](https://tecadmin.net/install-latest-nodejs-npm-on-ubuntu/)
+
+Setup system:
 1. Git pull repository
 2. open 2 terminals for simplicity
 3. Terminal 1: /pkmn_auto_chess/
