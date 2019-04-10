@@ -1,5 +1,6 @@
 Node installation:
 * [Windows](https://nodejs.org/en/download/)
+Follow instructions in link
 * [Ubuntu](https://tecadmin.net/install-latest-nodejs-npm-on-ubuntu/)
 1. sudo apt-get install curl software-properties-common
 2. curl -sL https://deb.nodesource.com/setup_11.x | sudo -E bash -
